@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>漫画「こたがはまの夕日」– 真照寺</title>
+<meta name="description" content="釈吉瑞の漫画「こたがはまの夕日」。スクロールして最後までお読みいただけます。">
+<meta property="og:title" content="漫画「こたがはまの夕日」– 真照寺">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://shinshoji.org/manga.html">
+<meta property="og:image" content="https://shinshoji.org/images/manga/kotagahama/01.webp">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --col-main: #7c3d1e; --col-accent: #c8902a;
+    --col-light: #f8f1e8; --col-dark: #3a2510;
+    --col-gray: #8a7a6a; --col-green: #4a6741;
+    --font-main: 'Meiryo UI', 'メイリオ', Meiryo, sans-serif;
+    --font-serif: 'Yu Mincho', '游明朝', 'YuMincho', 'Hiragino Mincho Pro', serif;
+    --radius: 8px; --shadow: 0 2px 16px rgba(60,30,0,.10);
+  }
+  body { font-family: var(--font-main); background: var(--col-light); color: var(--col-dark); line-height: 1.8; font-size: 15px; }
+  a { color: inherit; text-decoration: none; }
+
+    header { background: var(--col-dark); position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,.4); }
+  .header-inner { max-width: 1100px; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 16px; }
+  .logo { font-size: 1.1rem; font-weight: 700; color: #f0d080; white-space: nowrap; text-decoration: none; padding: 10px 0; font-family: var(--font-serif, serif); letter-spacing: .1em; }
+  .logo small { display: block; font-size: .55rem; color: #c8a060; letter-spacing: .05em; font-family: var(--font-main, sans-serif); font-weight: normal; }
+  nav { flex: 1; overflow-x: auto; }
+  nav ul { list-style: none; display: flex; gap: 2px; white-space: nowrap; }
+  nav a { color: #e8d5b0; text-decoration: none; font-size: 13px; padding: 6px 8px; display: block; border-radius: 4px; transition: background .2s, color .2s; letter-spacing: .05em; }
+  nav a:hover, nav a.active { background: var(--col-accent); color: #fff; }
+/* ページヒーロー */
+  .page-hero {
+    background: linear-gradient(160deg, #1e0e04 0%, #4a2208 45%, #7c3d1e 100%);
+    color: #f8f1e8; text-align: center; padding: 60px 24px 50px; position: relative; overflow: hidden;
+  }
+  .page-hero::before {
+    content: ''; position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23c8902a' fill-opacity='0.05'%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  .page-hero h1 { font-family: var(--font-serif); font-size: clamp(26px, 4.5vw, 44px); letter-spacing: .25em; position: relative; }
+  .hero-deco { width: 60px; height: 1px; background: linear-gradient(90deg, transparent, var(--col-accent), transparent); margin: 16px auto; }
+  .page-hero .hero-sub { color: #c8a870; font-size: 13px; letter-spacing: .15em; position: relative; }
+
+  
+  /* 漫画ビューア */
+  .manga-pages { max-width: 800px; margin: 0 auto; padding: 28px 12px 40px; }
+  .manga-pages img { display: block; width: 100%; height: auto; background: #fff; margin: 0 0 14px; box-shadow: var(--shadow); }
+  .manga-end { text-align: center; padding: 0 16px 56px; }
+  .manga-end a { display: inline-block; margin: 6px; padding: 10px 22px; border: 1px solid var(--col-main); border-radius: 24px; color: var(--col-main); font-size: 14px; }
+  .manga-end a:hover { background: var(--col-main); color: #fff; }
+  @media (max-width: 600px) { .manga-pages { padding: 0 0 28px; } .manga-pages img { margin-bottom: 6px; box-shadow: none; } }
+
+  footer { background: var(--col-dark); color: #c8b89a; padding: 48px 24px 24px; }
+  .footer-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; padding-bottom: 32px; border-bottom: 1px solid rgba(200,184,154,.2); }
+  .footer-brand .logo { font-size: 20px; }
+  .footer-brand p { margin-top: 12px; font-size: 13px; line-height: 1.8; color: #a89880; }
+  footer h4 { color: #f0dfc0; font-size: 14px; margin-bottom: 12px; letter-spacing: .1em; }
+  footer ul { list-style: none; }
+  footer ul li { margin-bottom: 8px; }
+  footer ul li a { font-size: 13px; color: #a89880; transition: color .2s; }
+  footer ul li a:hover { color: var(--col-accent); }
+  .footer-bottom { max-width: 1100px; margin: 20px auto 0; text-align: center; font-size: 12px; color: #6a5840; }
+.footer-inner { grid-template-columns: 1fr; }
+@media (max-width: 680px) {
+    .corner-nav { grid-template-columns: 1fr; }
+  }
+@media (max-width: 768px) {
+.footer-inner { grid-template-columns: 1fr; }
+    .essay-body-inner { padding: 24px 18px; }
+    .story-body-inner { padding: 24px 20px; }
+    .index-bar { top: 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">真照寺<small>Shinsho-ji Temple</small></a>
+    <nav><ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="about.html">お寺の紹介</a></li>
+      <li><a href="teaching.html">法話・教え</a></li>
+      <li><a href="events.html">行事案内</a></li>
+      <li><a href="news.html">お知らせ</a></li>
+      <li><a href="masters.html">偉大な師たち</a></li>
+      <li><a href="sougi.html">葬儀・法事</a></li>
+      <li><a href="ohaka.html">お墓・納骨</a></li>
+      <li><a href="kissui.html">釈吉瑞</a></li>
+      <li><a href="manga.html" class="active">漫画</a></li>
+      <li><a href="kyogaku.html">大切な遺産</a></li>
+      <li><a href="butten.html">仏典を紐解く</a></li>
+      <li><a href="kyo.html">経典体系図</a></li>
+      <li><a href="kukan.html">時空の対話</a></li>
+      <li><a href="rekishi.html">仏教史跡地図</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="page-hero" id="top">
+  <h1>こたがはまの夕日</h1>
+  <div class="hero-deco"></div>
+  <p class="hero-sub">漫画　釈吉瑞</p>
+</div>
+
+<main>
+  <div class="manga-pages">
+    <img src="images/manga/kotagahama/01.webp" width="1068" height="1473" alt="こたがはまの夕日 表紙" decoding="async" fetchpriority="high">
+    <img src="images/manga/kotagahama/02.webp" width="1068" height="1473" alt="こたがはまの夕日 2枚目" decoding="async">
+    <img src="images/manga/kotagahama/03.webp" width="1068" height="1473" alt="こたがはまの夕日 3枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/04.webp" width="1068" height="1473" alt="こたがはまの夕日 4枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/05.webp" width="1068" height="1473" alt="こたがはまの夕日 5枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/06.webp" width="1068" height="1473" alt="こたがはまの夕日 6枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/07.webp" width="1068" height="1473" alt="こたがはまの夕日 7枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/08.webp" width="1068" height="1473" alt="こたがはまの夕日 8枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/09.webp" width="1068" height="1473" alt="こたがはまの夕日 9枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/10.webp" width="1068" height="1473" alt="こたがはまの夕日 10枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/11.webp" width="1024" height="1536" alt="こたがはまの夕日 11枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/12.webp" width="1068" height="1473" alt="こたがはまの夕日 12枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/13.webp" width="1068" height="1473" alt="こたがはまの夕日 13枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/14.webp" width="1068" height="1473" alt="こたがはまの夕日 14枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/15.webp" width="1068" height="1473" alt="こたがはまの夕日 15枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/16.webp" width="1068" height="1473" alt="こたがはまの夕日 16枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/17.webp" width="1068" height="1473" alt="こたがはまの夕日 17枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/18.webp" width="1068" height="1473" alt="こたがはまの夕日 18枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/19.webp" width="1068" height="1473" alt="こたがはまの夕日 19枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/20.webp" width="1068" height="1473" alt="こたがはまの夕日 20枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/21.webp" width="1068" height="1473" alt="こたがはまの夕日 21枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/22.webp" width="1068" height="1473" alt="こたがはまの夕日 22枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/23.webp" width="1068" height="1473" alt="こたがはまの夕日 23枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/24.webp" width="1068" height="1473" alt="こたがはまの夕日 24枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/25.webp" width="1068" height="1473" alt="こたがはまの夕日 25枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/26.webp" width="1068" height="1473" alt="こたがはまの夕日 26枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/27.webp" width="1068" height="1473" alt="こたがはまの夕日 27枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/28.webp" width="1069" height="1472" alt="こたがはまの夕日 28枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/29.webp" width="1068" height="1473" alt="こたがはまの夕日 29枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/30.webp" width="1068" height="1473" alt="こたがはまの夕日 30枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/31.webp" width="1068" height="1473" alt="こたがはまの夕日 31枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/32.webp" width="1068" height="1473" alt="こたがはまの夕日 32枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/33.webp" width="1068" height="1473" alt="こたがはまの夕日 33枚目" decoding="async" loading="lazy">
+    <img src="images/manga/kotagahama/34.webp" width="1068" height="1473" alt="こたがはまの夕日 34枚目" decoding="async" loading="lazy">
+  </div>
+  <div class="manga-end">
+    <a href="#top">最初に戻る</a>
+    <a href="kissui.html">釈吉瑞のページへ</a>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo">
+        真照寺
+        <small>Shinsho-ji Temple</small>
+      </div>
+      <p>心静かに、ともに歩む場所。<br>どなたでもお気軽にお越しください。</p>
+    </div>
+    <div>
+      <h4>ページ案内</h4>
+      <ul>
+        <li><a href="about.html">お寺の紹介</a></li>
+        <li><a href="teaching.html">法話・仏教の教え</a></li>
+        <li><a href="events.html">行事案内</a></li>
+        <li><a href="news.html">お知らせ・ブログ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>ご相談・ご連絡</h4>
+      <ul>
+        <li><a href="sougi.html">法事・葬儀のご相談</a></li>
+        <li><a href="ohaka.html">お墓・納骨のご案内</a></li>
+        <li><a href="index.html#contact">お問い合わせ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 真照寺 All Rights Reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
