@@ -73,6 +73,15 @@
     .story-body-inner { padding: 24px 20px; }
     .index-bar { top: 0; }
   }
+
+  /* ほかの作品 */
+  .manga-works { max-width: 800px; margin: 0 auto; padding: 28px 16px 24px; }
+  .manga-works h2 { font-family: var(--font-serif); font-size: 18px; letter-spacing: .1em; text-align: center; margin-bottom: 14px; }
+  .works-row { display: flex; gap: 16px; justify-content: center; }
+  .works-row a { flex: 1 1 0; max-width: 240px; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); text-align: center; }
+  .works-row img { display: block; width: 100%; height: auto; }
+  .works-row span { display: block; padding: 10px 8px 12px; font-size: 14px; line-height: 1.5; color: var(--col-main); font-weight: 700; }
+  .works-row small { display: block; font-size: 12px; font-weight: normal; color: var(--col-gray); }
 </style>
 </head>
 <body>
@@ -107,6 +116,13 @@
 </div>
 
 <main>
+  <section class="manga-works">
+    <h2>十一面観音　全八話</h2>
+    <div class="works-row">
+      <a href="manga-juichimen.html"><img src="images/manga/juichimen/ja/001.webp?v=1" width="1068" height="1499" alt="十一面観音 日本語版 表紙" decoding="async"><span>日本語版<small>漫画　釈吉瑞</small></span></a>
+      <a href="manga-juichimen-en.html" lang="en"><img src="images/manga/juichimen/en/001.webp?v=1" width="1068" height="1499" alt="Eleven-Faced Kannon, English edition, cover" decoding="async"><span>English<small>Yoshio Kawamoto</small></span></a>
+    </div>
+  </section>
   <div class="manga-pages">
     <img src="images/manga/kotagahama/01.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 表紙" decoding="async" fetchpriority="high">
     <img src="images/manga/kotagahama/02.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 2枚目" decoding="async">
