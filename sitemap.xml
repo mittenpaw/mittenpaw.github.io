@@ -19,6 +19,7 @@
   <url><loc>https://shinshoji.org/shinshu.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://shinshoji.org/manga.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://shinshoji.org/manga-kotagahama.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://shinshoji.org/manga-kotagahama-en.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://shinshoji.org/manga-juichimen.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://shinshoji.org/manga-juichimen-en.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>

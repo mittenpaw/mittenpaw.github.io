@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>漫画 – 真照寺</title>
-<meta name="description" content="釈吉瑞の漫画「こたがはまの夕日」「十一面観音」と、英語版「Eleven-Faced Kannon」をお読みいただけます。">
+<meta name="description" content="釈吉瑞の漫画「こたがはまの夕日」「十一面観音」と、英語版「Sunset at Kotagahama」「Eleven-Faced Kannon」をお読みいただけます。">
 <meta property="og:title" content="漫画 – 真照寺">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://shinshoji.org/manga.html">
@@ -66,7 +66,7 @@
   }
 
   /* 作品一覧 */
-  .works { max-width: 1060px; margin: 0 auto; padding: 48px 24px 56px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+  .works { max-width: 1180px; margin: 0 auto; padding: 48px 24px 56px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
   .work { display: flex; flex-direction: column; color: var(--col-dark); }
   .work img { display: block; width: 100%; height: auto; box-shadow: 0 6px 24px rgba(60,30,0,.22); transition: transform .25s; }
   .work:hover img { transform: translateY(-4px); }
@@ -90,6 +90,7 @@
   .episodes li a:hover { background: var(--col-light); }
   .manga-copy { text-align: center; padding: 28px 16px; font-size: 13px; color: #75665a; }
 
+  @media (max-width: 1000px) { .works { grid-template-columns: 1fr 1fr; max-width: 720px; gap: 36px; } }
   @media (max-width: 760px) {
     .works { grid-template-columns: 1fr; gap: 0; padding: 12px 16px 24px; }
     .work { flex-direction: row; gap: 18px; padding: 22px 0; border-bottom: 1px solid rgba(124,61,30,.2); }
@@ -144,6 +145,15 @@
         <p class="meta">釈吉瑞　全36ページ</p>
         <p class="intro">承元二年（一二〇八）、越後・居多ヶ浜。荒い潮風のなか、浜辺を歩く親鸞と恵信尼の姿があった。</p>
         <span class="read">読む</span>
+      </div>
+    </a>
+    <a class="work" href="manga-kotagahama-en.html" lang="en">
+      <img src="images/manga/covers/kotagahama-en.webp?v=1" width="720" height="993" alt="Sunset at Kotagahama, cover" decoding="async">
+      <div class="work-text">
+        <h2 lang="en">Sunset at Kotagahama</h2>
+        <p class="meta">Yoshio Kawamoto. 36 pages</p>
+        <p class="intro">Echigo, 1208. Shinran and Eshinni walk the shore at Kotagahama in the rough sea wind.</p>
+        <span class="read">Read in English</span>
       </div>
     </a>
     <a class="work" href="manga-juichimen.html">
