@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>漫画「こたがはまの夕日」– 真照寺</title>
-<meta name="description" content="釈吉瑞の漫画「こたがはまの夕日」。スクロールして最後までお読みいただけます。">
-<meta property="og:title" content="漫画「こたがはまの夕日」– 真照寺">
-<meta property="og:type" content="article">
+<title>漫画 – 真照寺</title>
+<meta name="description" content="釈吉瑞の漫画「こたがはまの夕日」「十一面観音」と、英語版「Eleven-Faced Kannon」をお読みいただけます。">
+<meta property="og:title" content="漫画 – 真照寺">
+<meta property="og:type" content="website">
 <meta property="og:url" content="https://shinshoji.org/manga.html">
 <meta property="og:image" content="https://shinshoji.org/images/manga/kotagahama/01.webp?v=6">
 <style>
@@ -33,7 +33,7 @@
 /* ページヒーロー */
   .page-hero {
     background: linear-gradient(160deg, #1e0e04 0%, #4a2208 45%, #7c3d1e 100%);
-    color: #f8f1e8; text-align: center; padding: 60px 24px 50px; position: relative; overflow: hidden;
+    color: #f8f1e8; text-align: center; padding: 40px 24px 34px; position: relative; overflow: hidden;
   }
   .page-hero::before {
     content: ''; position: absolute; inset: 0;
@@ -43,15 +43,6 @@
   .hero-deco { width: 60px; height: 1px; background: linear-gradient(90deg, transparent, var(--col-accent), transparent); margin: 16px auto; }
   .page-hero .hero-sub { color: #c8a870; font-size: 13px; letter-spacing: .15em; position: relative; }
 
-  
-  /* 漫画ビューア */
-  .manga-pages { max-width: 800px; margin: 0 auto; padding: 28px 12px 40px; }
-  .manga-pages img { display: block; width: 100%; height: auto; background: #fff; margin: 0 0 14px; box-shadow: var(--shadow); }
-  .manga-copy { text-align: center; padding: 0 16px 28px; font-size: 13px; color: var(--col-gray); }
-  .manga-end { text-align: center; padding: 0 16px 56px; }
-  .manga-end a { display: inline-block; margin: 6px; padding: 10px 22px; border: 1px solid var(--col-main); border-radius: 24px; color: var(--col-main); font-size: 14px; }
-  .manga-end a:hover { background: var(--col-main); color: #fff; }
-  @media (max-width: 600px) { .manga-pages { padding: 0 0 28px; } .manga-pages img { margin-bottom: 6px; box-shadow: none; } }
 
   footer { background: var(--col-dark); color: #c8b89a; padding: 48px 24px 24px; }
   .footer-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; padding-bottom: 32px; border-bottom: 1px solid rgba(200,184,154,.2); }
@@ -74,14 +65,43 @@
     .index-bar { top: 0; }
   }
 
-  /* ほかの作品 */
-  .manga-works { max-width: 800px; margin: 0 auto; padding: 28px 16px 24px; }
-  .manga-works h2 { font-family: var(--font-serif); font-size: 18px; letter-spacing: .1em; text-align: center; margin-bottom: 14px; }
-  .works-row { display: flex; gap: 16px; justify-content: center; }
-  .works-row a { flex: 1 1 0; max-width: 240px; background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); text-align: center; }
-  .works-row img { display: block; width: 100%; height: auto; }
-  .works-row span { display: block; padding: 10px 8px 12px; font-size: 14px; line-height: 1.5; color: var(--col-main); font-weight: 700; }
-  .works-row small { display: block; font-size: 12px; font-weight: normal; color: var(--col-gray); }
+  /* 作品一覧 */
+  .works { max-width: 1060px; margin: 0 auto; padding: 48px 24px 56px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+  .work { display: flex; flex-direction: column; color: var(--col-dark); }
+  .work img { display: block; width: 100%; height: auto; box-shadow: 0 6px 24px rgba(60,30,0,.22); transition: transform .25s; }
+  .work:hover img { transform: translateY(-4px); }
+  .work-text { display: flex; flex-direction: column; flex: 1; padding-top: 20px; }
+  .work h2 { font-family: var(--font-serif); font-size: 22px; line-height: 1.4; letter-spacing: .06em; }
+  .work h2[lang=en] { letter-spacing: 0; }
+  .work .meta { font-size: 13px; color: #75665a; margin: 2px 0 10px; }
+  .work .intro { font-size: 14px; margin-bottom: 18px; }
+  .work .read { margin-top: auto; align-self: flex-start; padding: 9px 26px; border-radius: 24px; background: var(--col-main); color: #fff; font-size: 14px; transition: background .2s; }
+  .work:hover .read { background: var(--col-dark); }
+  a:focus-visible { outline: 3px solid var(--col-accent); outline-offset: 4px; }
+
+  /* 各話 */
+  .episodes { background: #fff; padding: 44px 24px 52px; }
+  .episodes h2 { font-family: var(--font-serif); font-size: 20px; letter-spacing: .1em; text-align: center; margin-bottom: 22px; }
+  .episodes ol { list-style: none; max-width: 860px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; grid-auto-flow: column; grid-template-rows: repeat(4, auto); column-gap: 48px; }
+  .episodes li { display: flex; align-items: baseline; border-bottom: 1px solid #e8dccb; }
+  .episodes li a { flex: 1; padding: 12px 4px; font-size: 15px; }
+  .episodes li b { display: inline-block; min-width: 6.4em; font-size: 13px; color: var(--col-main); }
+  .episodes li a.en { flex: none; padding: 12px 8px; font-size: 13px; color: var(--col-main); }
+  .episodes li a:hover { background: var(--col-light); }
+  .manga-copy { text-align: center; padding: 28px 16px; font-size: 13px; color: #75665a; }
+
+  @media (max-width: 760px) {
+    .works { grid-template-columns: 1fr; gap: 0; padding: 12px 16px 24px; }
+    .work { flex-direction: row; gap: 18px; padding: 22px 0; border-bottom: 1px solid rgba(124,61,30,.2); }
+    .work:last-child { border-bottom: 0; }
+    .work img { width: 42%; flex: none; align-self: flex-start; }
+    .work-text { padding-top: 0; min-width: 0; }
+    .work h2 { font-size: 19px; }
+    .work .intro { font-size: 13px; line-height: 1.7; margin-bottom: 14px; }
+    .episodes { padding: 32px 16px 36px; }
+    .episodes ol { display: block; }
+  }
+  @media (prefers-reduced-motion: reduce) { .work img { transition: none; } .work:hover img { transform: none; } }
 </style>
 </head>
 <body>
@@ -110,62 +130,56 @@
 </header>
 
 <div class="page-hero" id="top">
-  <h1>こたがはまの夕日</h1>
+  <h1>漫画</h1>
   <div class="hero-deco"></div>
-  <p class="hero-sub">漫画　釈吉瑞</p>
+  <p class="hero-sub">作　釈吉瑞</p>
 </div>
 
 <main>
-  <section class="manga-works">
-    <h2>十一面観音　全八話</h2>
-    <div class="works-row">
-      <a href="manga-juichimen.html"><img src="images/manga/juichimen/ja/001.webp?v=1" width="1068" height="1499" alt="十一面観音 日本語版 表紙" decoding="async"><span>日本語版<small>漫画　釈吉瑞</small></span></a>
-      <a href="manga-juichimen-en.html" lang="en"><img src="images/manga/juichimen/en/001.webp?v=1" width="1068" height="1499" alt="Eleven-Faced Kannon, English edition, cover" decoding="async"><span>English<small>Yoshio Kawamoto</small></span></a>
-    </div>
+  <section class="works" aria-label="作品一覧">
+    <a class="work" href="manga-kotagahama.html">
+      <img src="images/manga/covers/kotagahama.webp?v=1" width="720" height="993" alt="こたがはまの夕日 表紙" decoding="async">
+      <div class="work-text">
+        <h2>こたがはまの夕日</h2>
+        <p class="meta">釈吉瑞　全36ページ</p>
+        <p class="intro">承元二年（一二〇八）、越後・居多ヶ浜。荒い潮風のなか、浜辺を歩く親鸞と恵信尼の姿があった。</p>
+        <span class="read">読む</span>
+      </div>
+    </a>
+    <a class="work" href="manga-juichimen.html">
+      <img src="images/manga/covers/juichimen-ja.webp?v=1" width="720" height="993" alt="十一面観音 表紙" decoding="async">
+      <div class="work-text">
+        <h2>十一面観音</h2>
+        <p class="meta">釈吉瑞　全八話 完結</p>
+        <p class="intro">昭和十一年（一九三六）、京都・西陣。仕立て場で針を持つ澄は、気がつくと水の上にいた。</p>
+        <span class="read">読む</span>
+      </div>
+    </a>
+    <a class="work" href="manga-juichimen-en.html" lang="en">
+      <img src="images/manga/covers/juichimen-en.webp?v=1" width="720" height="993" alt="Eleven-Faced Kannon, cover" decoding="async">
+      <div class="work-text">
+        <h2 lang="en">Eleven-Faced Kannon</h2>
+        <p class="meta">Yoshio Kawamoto. Complete in eight episodes</p>
+        <p class="intro">Kyoto, 1936. Sumi is sewing late in a Nishijin workshop when she finds herself upon the water.</p>
+        <span class="read">Read in English</span>
+      </div>
+    </a>
   </section>
-  <div class="manga-pages">
-    <img src="images/manga/kotagahama/01.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 表紙" decoding="async" fetchpriority="high">
-    <img src="images/manga/kotagahama/02.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 2枚目" decoding="async">
-    <img src="images/manga/kotagahama/03.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 3枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/04.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 4枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/05.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 5枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/06.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 6枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/07.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 7枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/08.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 8枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/09.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 9枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/10.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 10枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/11.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 11枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/12.webp?v=6" width="1024" height="1536" alt="こたがはまの夕日 12枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/13.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 13枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/14.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 14枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/15.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 15枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/16.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 16枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/17.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 17枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/18.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 18枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/19.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 19枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/20.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 20枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/21.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 21枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/22.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 22枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/23.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 23枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/24.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 24枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/25.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 25枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/26.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 26枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/27.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 27枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/28.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 28枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/29.webp?v=6" width="1069" height="1472" alt="こたがはまの夕日 29枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/30.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 30枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/31.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 31枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/32.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 32枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/33.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 33枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/34.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 34枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/35.webp?v=6" width="1068" height="1473" alt="こたがはまの夕日 35枚目" decoding="async" loading="lazy">
-    <img src="images/manga/kotagahama/36.webp?v=7" width="1068" height="1473" alt="こたがはまの夕日 36枚目" decoding="async" loading="lazy">
-  </div>
+
+  <section class="episodes">
+    <h2>十一面観音　各話から読む</h2>
+    <ol>
+      <li><a href="manga-juichimen.html#p002"><b>第一話</b>澄の帰還</a><a class="en" lang="en" href="manga-juichimen-en.html#p002" aria-label="Read episode 1 in English">English</a></li>
+      <li><a href="manga-juichimen.html#p034"><b>第二話</b>まだ、名もない人たち</a><a class="en" lang="en" href="manga-juichimen-en.html#p034" aria-label="Read episode 2 in English">English</a></li>
+      <li><a href="manga-juichimen.html#p046"><b>第三話</b>響きと救済</a><a class="en" lang="en" href="manga-juichimen-en.html#p046" aria-label="Read episode 3 in English">English</a></li>
+      <li><a href="manga-juichimen.html#p074"><b>第四話</b>共鳴する声と忠義</a><a class="en" lang="en" href="manga-juichimen-en.html#p074" aria-label="Read episode 4 in English">English</a></li>
+      <li><a href="manga-juichimen.html#p101"><b>第五話</b>何を護るのか</a><a class="en" lang="en" href="manga-juichimen-en.html#p101" aria-label="Read episode 5 in English">English</a></li>
+      <li><a href="manga-juichimen.html#p117"><b>第六話</b>人間であること</a><a class="en" lang="en" href="manga-juichimen-en.html#p117" aria-label="Read episode 6 in English">English</a></li>
+      <li><a href="manga-juichimen.html#p137"><b>第七話</b>まだ見ぬ花へ</a><a class="en" lang="en" href="manga-juichimen-en.html#p137" aria-label="Read episode 7 in English">English</a></li>
+      <li><a href="manga-juichimen.html#p155"><b>最終第八話</b>無量寿</a><a class="en" lang="en" href="manga-juichimen-en.html#p155" aria-label="Read episode 8 in English">English</a></li>
+    </ol>
+  </section>
   <p class="manga-copy">&copy; 2026 釈吉瑞 無断転載・複製を禁じます。</p>
-  <div class="manga-end">
-    <a href="#top">最初に戻る</a>
-    <a href="kissui.html">釈吉瑞のページへ</a>
-  </div>
 </main>
 
 <footer>

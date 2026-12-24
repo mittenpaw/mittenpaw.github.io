@@ -82,6 +82,18 @@
   .ep-nav a { display: inline-block; margin: 4px; padding: 6px 14px; border: 1px solid var(--col-main); border-radius: 20px; color: var(--col-main); font-size: 13px; }
   .ep-nav a:hover { background: var(--col-main); color: #fff; }
   .manga-pages img { scroll-margin-top: 64px; }
+
+  /* ほかの作品 */
+  .manga-back { max-width: 800px; margin: 0 auto; padding: 16px 16px 0; font-size: 13px; }
+  .manga-back a { color: var(--col-main); display: inline-block; padding: 6px 0; }
+  .manga-back a:hover { text-decoration: underline; }
+  .manga-others { border-top: 1px solid rgba(124,61,30,.2); max-width: 640px; margin: 0 auto; padding: 32px 16px 56px; }
+  .manga-others h2 { font-family: var(--font-serif); font-size: 18px; letter-spacing: .1em; text-align: center; margin-bottom: 18px; }
+  .others-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 440px; margin: 0 auto; }
+  .others-row a { text-align: center; font-size: 14px; line-height: 1.5; font-weight: 700; color: var(--col-main); }
+  .others-row a:hover { text-decoration: underline; }
+  .others-row img { display: block; width: 100%; height: auto; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .others-row small { display: block; font-size: 12px; font-weight: normal; color: var(--col-gray); }
 </style>
 </head>
 <body>
@@ -116,6 +128,7 @@
 </div>
 
 <main>
+  <p class="manga-back"><a href="manga.html">← 漫画の一覧へ</a></p>
   <div class="ep-nav">
     <p class="lead">コマと吹き出しは、右から左へお読みください。</p>
     <a href="#p002">第一話</a>
@@ -315,6 +328,13 @@
     <a href="manga-juichimen-en.html">英語版 (English)</a>
     <a href="manga.html">漫画のページへ</a>
   </div>
+  <section class="manga-others">
+    <h2>ほかの作品</h2>
+    <div class="others-row">
+      <a href="manga-kotagahama.html"><img src="images/manga/covers/kotagahama.webp?v=1" width="720" height="993" alt="" decoding="async" loading="lazy"><span lang="ja">こたがはまの夕日</span><small>全36ページ</small></a>
+      <a href="manga-juichimen-en.html"><img src="images/manga/covers/juichimen-en.webp?v=1" width="720" height="993" alt="" decoding="async" loading="lazy"><span lang="en">Eleven-Faced Kannon</span><small>英語版</small></a>
+    </div>
+  </section>
 </main>
 
 <footer>
