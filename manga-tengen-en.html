@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Move at Tengen — Shiraishi and Sidotti – 真照寺</title>
+<meta name="description" content="Edo, 1709. Arai Shiraishi and the Italian missionary Giovanni Battista Sidotti meet in a dialogue across civilizations and faiths.">
+<meta property="og:title" content="A Move at Tengen — Shiraishi and Sidotti">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://shinshoji.org/manga-tengen-en.html">
+<meta property="og:image" content="https://shinshoji.org/images/manga/tengen/en/001.webp?v=1-a08cb2d6955acb7c">
+<link rel="alternate" hreflang="ja" href="https://shinshoji.org/manga-tengen.html">
+<link rel="alternate" hreflang="en" href="https://shinshoji.org/manga-tengen-en.html">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --col-main: #7c3d1e; --col-accent: #c8902a;
+    --col-light: #f8f1e8; --col-dark: #3a2510;
+    --col-gray: #8a7a6a; --col-green: #4a6741;
+    --font-main: 'Meiryo UI', 'メイリオ', Meiryo, sans-serif;
+    --font-serif: 'Yu Mincho', '游明朝', 'YuMincho', 'Hiragino Mincho Pro', serif;
+    --radius: 8px; --shadow: 0 2px 16px rgba(60,30,0,.10);
+  }
+  body { font-family: var(--font-main); background: var(--col-light); color: var(--col-dark); line-height: 1.8; font-size: 15px; }
+  a { color: inherit; text-decoration: none; }
+
+    header { background: var(--col-dark); position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 8px rgba(0,0,0,.4); }
+  .header-inner { max-width: 1100px; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; gap: 16px; }
+  .logo { font-size: 1.1rem; font-weight: 700; color: #f0d080; white-space: nowrap; text-decoration: none; padding: 10px 0; font-family: var(--font-serif, serif); letter-spacing: .1em; }
+  .logo small { display: block; font-size: .55rem; color: #c8a060; letter-spacing: .05em; font-family: var(--font-main, sans-serif); font-weight: normal; }
+  nav { flex: 1; overflow-x: auto; }
+  nav ul { list-style: none; display: flex; gap: 2px; white-space: nowrap; }
+  nav a { color: #e8d5b0; text-decoration: none; font-size: 13px; padding: 6px 8px; display: block; border-radius: 4px; transition: background .2s, color .2s; letter-spacing: .05em; }
+  nav a:hover, nav a.active { background: var(--col-accent); color: #fff; }
+/* ページヒーロー */
+  .page-hero {
+    background: linear-gradient(160deg, #1e0e04 0%, #4a2208 45%, #7c3d1e 100%);
+    color: #f8f1e8; text-align: center; padding: 60px 24px 50px; position: relative; overflow: hidden;
+  }
+  .page-hero::before {
+    content: ''; position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23c8902a' fill-opacity='0.05'%3E%3Ccircle cx='30' cy='30' r='4'/%3E%3C/g%3E%3C/svg%3E");
+  }
+  .page-hero h1 { font-family: var(--font-serif); font-size: clamp(26px, 4.5vw, 44px); letter-spacing: .25em; position: relative; }
+  .hero-deco { width: 60px; height: 1px; background: linear-gradient(90deg, transparent, var(--col-accent), transparent); margin: 16px auto; }
+  .page-hero .hero-sub { color: #c8a870; font-size: 13px; letter-spacing: .15em; position: relative; }
+
+  
+  /* 漫画ビューア */
+  .manga-pages { max-width: 800px; margin: 0 auto; padding: 28px 12px 40px; }
+  .manga-pages img { display: block; width: 100%; height: auto; background: #fff; margin: 0 0 14px; box-shadow: var(--shadow); }
+  .manga-copy { text-align: center; padding: 0 16px 28px; font-size: 13px; color: var(--col-gray); }
+  .manga-end { text-align: center; padding: 0 16px 56px; }
+  .manga-end a { display: inline-block; margin: 6px; padding: 10px 22px; border: 1px solid var(--col-main); border-radius: 24px; color: var(--col-main); font-size: 14px; }
+  .manga-end a:hover { background: var(--col-main); color: #fff; }
+  @media (max-width: 600px) { .manga-pages { padding: 0 0 28px; } .manga-pages img { margin-bottom: 6px; box-shadow: none; } }
+
+  footer { background: var(--col-dark); color: #c8b89a; padding: 48px 24px 24px; }
+  .footer-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; padding-bottom: 32px; border-bottom: 1px solid rgba(200,184,154,.2); }
+  .footer-brand .logo { font-size: 20px; }
+  .footer-brand p { margin-top: 12px; font-size: 13px; line-height: 1.8; color: #a89880; }
+  footer h4 { color: #f0dfc0; font-size: 14px; margin-bottom: 12px; letter-spacing: .1em; }
+  footer ul { list-style: none; }
+  footer ul li { margin-bottom: 8px; }
+  footer ul li a { font-size: 13px; color: #a89880; transition: color .2s; }
+  footer ul li a:hover { color: var(--col-accent); }
+  .footer-bottom { max-width: 1100px; margin: 20px auto 0; text-align: center; font-size: 12px; color: #6a5840; }
+.footer-inner { grid-template-columns: 1fr; }
+@media (max-width: 680px) {
+    .corner-nav { grid-template-columns: 1fr; }
+  }
+@media (max-width: 768px) {
+.footer-inner { grid-template-columns: 1fr; }
+    .essay-body-inner { padding: 24px 18px; }
+    .story-body-inner { padding: 24px 20px; }
+    .index-bar { top: 0; }
+  }
+
+  /* 十一面観音 */
+  .ep-nav { max-width: 800px; margin: 0 auto; padding: 24px 16px 16px; text-align: center; }
+  .ep-nav .lead { font-size: 13px; color: var(--col-gray); margin-bottom: 10px; }
+  .ep-nav a { display: inline-block; margin: 4px; padding: 6px 14px; border: 1px solid var(--col-main); border-radius: 20px; color: var(--col-main); font-size: 13px; }
+  .ep-nav a:hover { background: var(--col-main); color: #fff; }
+  .manga-pages img { scroll-margin-top: 64px; }
+
+  /* ほかの作品 */
+  .manga-back { max-width: 800px; margin: 0 auto; padding: 16px 16px 0; font-size: 13px; }
+  .manga-back a { color: var(--col-main); display: inline-block; padding: 6px 0; }
+  .manga-back a:hover { text-decoration: underline; }
+  .manga-others { border-top: 1px solid rgba(124,61,30,.2); max-width: 640px; margin: 0 auto; padding: 32px 16px 56px; }
+  .manga-others h2 { font-family: var(--font-serif); font-size: 18px; letter-spacing: .1em; text-align: center; margin-bottom: 18px; }
+  .others-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 440px; margin: 0 auto; }
+  .others-row a { text-align: center; font-size: 14px; line-height: 1.5; font-weight: 700; color: var(--col-main); }
+  .others-row a:hover { text-decoration: underline; }
+  .others-row img { display: block; width: 100%; height: auto; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .others-row small { display: block; font-size: 12px; font-weight: normal; color: var(--col-gray); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">真照寺<small>Shinsho-ji Temple</small></a>
+    <nav><ul>
+      <li><a href="index.html">ホーム</a></li>
+      <li><a href="about.html">お寺の紹介</a></li>
+      <li><a href="teaching.html">法話・教え</a></li>
+      <li><a href="events.html">行事案内</a></li>
+      <li><a href="news.html">お知らせ</a></li>
+      <li><a href="masters.html">偉大な師たち</a></li>
+      <li><a href="sougi.html">葬儀・法事</a></li>
+      <li><a href="ohaka.html">お墓・納骨</a></li>
+      <li><a href="kissui.html">釈吉瑞</a></li>
+      <li><a href="manga.html" class="active">漫画</a></li>
+      <li><a href="kyogaku.html">大切な遺産</a></li>
+      <li><a href="butten.html">仏典を紐解く</a></li>
+      <li><a href="kyo.html">経典体系図</a></li>
+      <li><a href="kukan.html">時空の対話</a></li>
+      <li><a href="rekishi.html">仏教史跡地図</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<div class="page-hero" id="top">
+  <h1 style="letter-spacing:.06em">A Move at Tengen — Shiraishi and Sidotti</h1>
+  <div class="hero-deco"></div>
+  <p class="hero-sub">Manga by Shaku Kichizui｜105 story pages, 107 pages including cover and colophon</p>
+</div>
+
+<main>
+  <p class="manga-back"><a href="manga.html">← All manga</a></p>
+  <div class="ep-nav">
+    <p class="lead">Within each page, read the panels and balloons from right to left.</p>
+      <a href="#p002">Chapter One: The Man on the Island</a>
+      <a href="#p020">Chapter Two: Child of Fire and Ancestral Law</a>
+      <a href="#p026">Chapter Three: Civilizations Meet</a>
+      <a href="#p040">Chapter Four — Measuring the World</a>
+      <a href="#p060">Chapter Five — The Man Who Would Not Answer</a>
+      <a href="#p067">Chapter Six — Faith and Reason</a>
+      <a href="#p090">Chapter Seven — Three Boxes and Three Courses of Action</a>
+      <a href="#p100">Chapter Eight — Shiraishi as a Man: A Letter to Mother</a>
+      <a href="manga-tengen.html" lang="ja">日本語版</a>
+    </div>
+  <div class="manga-pages">
+    <img id="p001" src="images/manga/tengen/en/001.webp?v=1-a08cb2d6955acb7c" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Cover" decoding="async" fetchpriority="high">
+    <img id="p002" src="images/manga/tengen/en/002.webp?v=1-68580f45b4ddad97" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 1" decoding="async" loading="lazy">
+    <img id="p003" src="images/manga/tengen/en/003.webp?v=1-2d91625a2bc8b9de" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 2" decoding="async" loading="lazy">
+    <img id="p004" src="images/manga/tengen/en/004.webp?v=1-22066ee625de3922" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 3" decoding="async" loading="lazy">
+    <img id="p005" src="images/manga/tengen/en/005.webp?v=1-324ae25c2b5b4f34" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 4" decoding="async" loading="lazy">
+    <img id="p006" src="images/manga/tengen/en/006.webp?v=1-b7480760a289a881" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 5" decoding="async" loading="lazy">
+    <img id="p007" src="images/manga/tengen/en/007.webp?v=1-79ba3c5ba71cc648" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 6" decoding="async" loading="lazy">
+    <img id="p008" src="images/manga/tengen/en/008.webp?v=1-f7c38ccd6a6cb2df" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 7" decoding="async" loading="lazy">
+    <img id="p009" src="images/manga/tengen/en/009.webp?v=1-8b439a13afa6958e" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 8" decoding="async" loading="lazy">
+    <img id="p010" src="images/manga/tengen/en/010.webp?v=1-b488af7fde81a101" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 9" decoding="async" loading="lazy">
+    <img id="p011" src="images/manga/tengen/en/011.webp?v=1-79958ba134f9e9e6" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 10" decoding="async" loading="lazy">
+    <img id="p012" src="images/manga/tengen/en/012.webp?v=1-a3a2e4f6d37c2d0b" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 11" decoding="async" loading="lazy">
+    <img id="p013" src="images/manga/tengen/en/013.webp?v=1-0ef6a6e120ff363c" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 12" decoding="async" loading="lazy">
+    <img id="p014" src="images/manga/tengen/en/014.webp?v=1-6bfc26b1091a376b" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 13" decoding="async" loading="lazy">
+    <img id="p015" src="images/manga/tengen/en/015.webp?v=1-f788827703667438" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 14" decoding="async" loading="lazy">
+    <img id="p016" src="images/manga/tengen/en/016.webp?v=1-488578e0586e90d3" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 15" decoding="async" loading="lazy">
+    <img id="p017" src="images/manga/tengen/en/017.webp?v=1-be342c6a84693adf" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 16" decoding="async" loading="lazy">
+    <img id="p018" src="images/manga/tengen/en/018.webp?v=1-d5ccac026add11d0" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 17" decoding="async" loading="lazy">
+    <img id="p019" src="images/manga/tengen/en/019.webp?v=1-d4c477da2baadb77" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 18" decoding="async" loading="lazy">
+    <img id="p020" src="images/manga/tengen/en/020.webp?v=1-7abdebf463d7ca33" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 19" decoding="async" loading="lazy">
+    <img id="p021" src="images/manga/tengen/en/021.webp?v=1-a6b58e9a38c4808b" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 20" decoding="async" loading="lazy">
+    <img id="p022" src="images/manga/tengen/en/022.webp?v=1-fdd1d512d77ffb2a" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 21" decoding="async" loading="lazy">
+    <img id="p023" src="images/manga/tengen/en/023.webp?v=1-07d03743355cfcc7" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 22" decoding="async" loading="lazy">
+    <img id="p024" src="images/manga/tengen/en/024.webp?v=1-7bd2ecbafbefce36" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 23" decoding="async" loading="lazy">
+    <img id="p025" src="images/manga/tengen/en/025.webp?v=1-2eeaea43d184a8dd" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 24" decoding="async" loading="lazy">
+    <img id="p026" src="images/manga/tengen/en/026.webp?v=1-610eefc8072767aa" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 25" decoding="async" loading="lazy">
+    <img id="p027" src="images/manga/tengen/en/027.webp?v=1-40c6bc00a8b627f9" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 26" decoding="async" loading="lazy">
+    <img id="p028" src="images/manga/tengen/en/028.webp?v=1-73f3bd3de7fbc809" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 27" decoding="async" loading="lazy">
+    <img id="p029" src="images/manga/tengen/en/029.webp?v=1-e08c1ca0ed99f60c" width="864" height="1209" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 28" decoding="async" loading="lazy">
+    <img id="p030" src="images/manga/tengen/en/030.webp?v=1-d7c0a84f91c9e408" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 29" decoding="async" loading="lazy">
+    <img id="p031" src="images/manga/tengen/en/031.webp?v=1-3c30341808faac0a" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 30" decoding="async" loading="lazy">
+    <img id="p032" src="images/manga/tengen/en/032.webp?v=1-4df88118db092c24" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 31" decoding="async" loading="lazy">
+    <img id="p033" src="images/manga/tengen/en/033.webp?v=1-f373049ac91792b6" width="864" height="1209" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 32" decoding="async" loading="lazy">
+    <img id="p034" src="images/manga/tengen/en/034.webp?v=1-cb1be288061e275a" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 33" decoding="async" loading="lazy">
+    <img id="p035" src="images/manga/tengen/en/035.webp?v=1-bece078d794ca971" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 34" decoding="async" loading="lazy">
+    <img id="p036" src="images/manga/tengen/en/036.webp?v=1-9da6124a96aa93b9" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 35" decoding="async" loading="lazy">
+    <img id="p037" src="images/manga/tengen/en/037.webp?v=1-38a7cb8340b8aa95" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 36" decoding="async" loading="lazy">
+    <img id="p038" src="images/manga/tengen/en/038.webp?v=1-dde12ebcc1f5ee57" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 37" decoding="async" loading="lazy">
+    <img id="p039" src="images/manga/tengen/en/039.webp?v=1-a2cc853118c36cd0" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 38" decoding="async" loading="lazy">
+    <img id="p040" src="images/manga/tengen/en/040.webp?v=1-27293b4b9ab249d7" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 39" decoding="async" loading="lazy">
+    <img id="p041" src="images/manga/tengen/en/041.webp?v=1-30131ad4f518d98c" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 40" decoding="async" loading="lazy">
+    <img id="p042" src="images/manga/tengen/en/042.webp?v=1-f7ce2aca78226ab2" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 41" decoding="async" loading="lazy">
+    <img id="p043" src="images/manga/tengen/en/043.webp?v=1-d5bc257b7f3e4b36" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 42" decoding="async" loading="lazy">
+    <img id="p044" src="images/manga/tengen/en/044.webp?v=1-07de397df2e31631" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 43" decoding="async" loading="lazy">
+    <img id="p045" src="images/manga/tengen/en/045.webp?v=1-0ad1b8a0423a82d9" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 44" decoding="async" loading="lazy">
+    <img id="p046" src="images/manga/tengen/en/046.webp?v=1-e1d276f3dc3105e8" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 45" decoding="async" loading="lazy">
+    <img id="p047" src="images/manga/tengen/en/047.webp?v=1-32f423c8bd724358" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 46" decoding="async" loading="lazy">
+    <img id="p048" src="images/manga/tengen/en/048.webp?v=1-40bfb55a3d9931a4" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 47" decoding="async" loading="lazy">
+    <img id="p049" src="images/manga/tengen/en/049.webp?v=1-8d38bc9795a52615" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 48" decoding="async" loading="lazy">
+    <img id="p050" src="images/manga/tengen/en/050.webp?v=1-db7714835a7462e8" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 49" decoding="async" loading="lazy">
+    <img id="p051" src="images/manga/tengen/en/051.webp?v=1-959b4bb6dfcf55bf" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 50" decoding="async" loading="lazy">
+    <img id="p052" src="images/manga/tengen/en/052.webp?v=1-4acd933bf2c4991f" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 51" decoding="async" loading="lazy">
+    <img id="p053" src="images/manga/tengen/en/053.webp?v=1-0153a063ff36ec31" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 52" decoding="async" loading="lazy">
+    <img id="p054" src="images/manga/tengen/en/054.webp?v=1-6c59ff407c4e5732" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 53" decoding="async" loading="lazy">
+    <img id="p055" src="images/manga/tengen/en/055.webp?v=1-ffb5dcbcf5c4a209" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 54" decoding="async" loading="lazy">
+    <img id="p056" src="images/manga/tengen/en/056.webp?v=1-d32917c65d267201" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 55" decoding="async" loading="lazy">
+    <img id="p057" src="images/manga/tengen/en/057.webp?v=1-96969009d064563f" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 56" decoding="async" loading="lazy">
+    <img id="p058" src="images/manga/tengen/en/058.webp?v=1-6861d8735dbbe103" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 57" decoding="async" loading="lazy">
+    <img id="p059" src="images/manga/tengen/en/059.webp?v=1-85ce20b77aa9929a" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 58" decoding="async" loading="lazy">
+    <img id="p060" src="images/manga/tengen/en/060.webp?v=1-93937721baf77d44" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 59" decoding="async" loading="lazy">
+    <img id="p061" src="images/manga/tengen/en/061.webp?v=1-a5c993e0b8450744" width="864" height="1209" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 60" decoding="async" loading="lazy">
+    <img id="p062" src="images/manga/tengen/en/062.webp?v=1-8541fb5cbada4e65" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 61" decoding="async" loading="lazy">
+    <img id="p063" src="images/manga/tengen/en/063.webp?v=1-9d06f8c83b292d2f" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 62" decoding="async" loading="lazy">
+    <img id="p064" src="images/manga/tengen/en/064.webp?v=1-c47725ac16399c8f" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 63" decoding="async" loading="lazy">
+    <img id="p065" src="images/manga/tengen/en/065.webp?v=1-31dbeceb5d9aeb69" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 64" decoding="async" loading="lazy">
+    <img id="p066" src="images/manga/tengen/en/066.webp?v=1-e7917a01fd8ca667" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 65" decoding="async" loading="lazy">
+    <img id="p067" src="images/manga/tengen/en/067.webp?v=1-b0804efc15fc22ce" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 66" decoding="async" loading="lazy">
+    <img id="p068" src="images/manga/tengen/en/068.webp?v=1-8a4f5e23824daa0d" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 67" decoding="async" loading="lazy">
+    <img id="p069" src="images/manga/tengen/en/069.webp?v=1-1ee413a7b1aed313" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 68" decoding="async" loading="lazy">
+    <img id="p070" src="images/manga/tengen/en/070.webp?v=1-7d4f8e6175887d78" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 69" decoding="async" loading="lazy">
+    <img id="p071" src="images/manga/tengen/en/071.webp?v=1-567db540e9a307dc" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 70" decoding="async" loading="lazy">
+    <img id="p072" src="images/manga/tengen/en/072.webp?v=1-bb8ee7421c76e7ee" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 71" decoding="async" loading="lazy">
+    <img id="p073" src="images/manga/tengen/en/073.webp?v=1-fa077f783101c1c9" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 72" decoding="async" loading="lazy">
+    <img id="p074" src="images/manga/tengen/en/074.webp?v=1-66638a97f32bac8d" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 73" decoding="async" loading="lazy">
+    <img id="p075" src="images/manga/tengen/en/075.webp?v=1-8781c89e81dcd919" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 74" decoding="async" loading="lazy">
+    <img id="p076" src="images/manga/tengen/en/076.webp?v=1-e8003e30213da7eb" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 75" decoding="async" loading="lazy">
+    <img id="p077" src="images/manga/tengen/en/077.webp?v=1-c2a9c6c1363191d5" width="864" height="1209" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 76" decoding="async" loading="lazy">
+    <img id="p078" src="images/manga/tengen/en/078.webp?v=1-34ec81d3b6750c8c" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 77" decoding="async" loading="lazy">
+    <img id="p079" src="images/manga/tengen/en/079.webp?v=1-985b65cd546cd2b7" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 78" decoding="async" loading="lazy">
+    <img id="p080" src="images/manga/tengen/en/080.webp?v=1-babde768aa67ebdb" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 79" decoding="async" loading="lazy">
+    <img id="p081" src="images/manga/tengen/en/081.webp?v=1-4c46469dfaf9314e" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 80" decoding="async" loading="lazy">
+    <img id="p082" src="images/manga/tengen/en/082.webp?v=1-2ba9cfce7bac969e" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 81" decoding="async" loading="lazy">
+    <img id="p083" src="images/manga/tengen/en/083.webp?v=1-7861a8c5cca79c6d" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 82" decoding="async" loading="lazy">
+    <img id="p084" src="images/manga/tengen/en/084.webp?v=1-076f8ec659e101ca" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 83" decoding="async" loading="lazy">
+    <img id="p085" src="images/manga/tengen/en/085.webp?v=1-f44e5a723eeefd75" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 84" decoding="async" loading="lazy">
+    <img id="p086" src="images/manga/tengen/en/086.webp?v=1-c1b580624c7cfbe7" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 85" decoding="async" loading="lazy">
+    <img id="p087" src="images/manga/tengen/en/087.webp?v=1-4738bee2b02658b4" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 86" decoding="async" loading="lazy">
+    <img id="p088" src="images/manga/tengen/en/088.webp?v=1-e468d068f5542323" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 87" decoding="async" loading="lazy">
+    <img id="p089" src="images/manga/tengen/en/089.webp?v=1-eecc14c720a58fce" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 88" decoding="async" loading="lazy">
+    <img id="p090" src="images/manga/tengen/en/090.webp?v=1-7f62a498e1f81d41" width="864" height="1209" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 89" decoding="async" loading="lazy">
+    <img id="p091" src="images/manga/tengen/en/091.webp?v=1-bb3a62c69c19dca3" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 90" decoding="async" loading="lazy">
+    <img id="p092" src="images/manga/tengen/en/092.webp?v=1-7af5494e3e7fc933" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 91" decoding="async" loading="lazy">
+    <img id="p093" src="images/manga/tengen/en/093.webp?v=1-b4c94c8c20e2127f" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 92" decoding="async" loading="lazy">
+    <img id="p094" src="images/manga/tengen/en/094.webp?v=1-0a011b922af6a0cc" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 93" decoding="async" loading="lazy">
+    <img id="p095" src="images/manga/tengen/en/095.webp?v=1-bc5fe32136110571" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 94" decoding="async" loading="lazy">
+    <img id="p096" src="images/manga/tengen/en/096.webp?v=1-7f06cba3501ebf83" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 95" decoding="async" loading="lazy">
+    <img id="p097" src="images/manga/tengen/en/097.webp?v=1-b81f0b458e1c032e" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 96" decoding="async" loading="lazy">
+    <img id="p098" src="images/manga/tengen/en/098.webp?v=1-b6b1666c47af6af4" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 97" decoding="async" loading="lazy">
+    <img id="p099" src="images/manga/tengen/en/099.webp?v=1-579a12c56a783dd3" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 98" decoding="async" loading="lazy">
+    <img id="p100" src="images/manga/tengen/en/100.webp?v=1-c4e6c5cf78173c3c" width="864" height="1209" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 99" decoding="async" loading="lazy">
+    <img id="p101" src="images/manga/tengen/en/101.webp?v=1-ea4107b0fb0dbef7" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 100" decoding="async" loading="lazy">
+    <img id="p102" src="images/manga/tengen/en/102.webp?v=1-78f86d1d3e842afe" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 101" decoding="async" loading="lazy">
+    <img id="p103" src="images/manga/tengen/en/103.webp?v=1-7538b371f2c2f0fc" width="864" height="1209" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 102" decoding="async" loading="lazy">
+    <img id="p104" src="images/manga/tengen/en/104.webp?v=1-b321a479a84a6add" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 103" decoding="async" loading="lazy">
+    <img id="p105" src="images/manga/tengen/en/105.webp?v=1-09ad357e380bebd9" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 104" decoding="async" loading="lazy">
+    <img id="p106" src="images/manga/tengen/en/106.webp?v=1-695300b1636bba54" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Story page 105" decoding="async" loading="lazy">
+    <img id="p107" src="images/manga/tengen/en/107.webp?v=1-3a9215a6bc806951" width="1800" height="2520" alt="A Move at Tengen — Shiraishi and Sidotti, Colophon and fiction disclaimer" decoding="async" loading="lazy">
+  </div>
+  <p class="manga-copy">&copy; 2027 Shaku Kichizui. All Rights Reserved.</p>
+  <div class="manga-end">
+    <a href="#top">Back to top</a>
+    <a href="manga-tengen.html">日本語版 (Japanese)</a>
+    <a href="manga.html">All manga</a>
+  </div>
+  <section class="manga-others">
+    <h2>More manga</h2>
+    <div class="others-row">
+      <a href="manga-kotagahama-en.html"><img src="images/manga/covers/kotagahama-en.webp?v=3-c8a5ba2c10a0c2c8" width="720" height="993" alt="" decoding="async" loading="lazy"><span>Sunset at Kotagahama</span></a>
+      <a href="manga-juichimen-en.html"><img src="images/manga/covers/juichimen-en.webp?v=20261228c" width="720" height="993" alt="" decoding="async" loading="lazy"><span>Eleven-Faced Kannon</span></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo">
+        真照寺
+        <small>Shinsho-ji Temple</small>
+      </div>
+      <p>心静かに、ともに歩む場所。<br>どなたでもお気軽にお越しください。</p>
+    </div>
+    <div>
+      <h4>ページ案内</h4>
+      <ul>
+        <li><a href="about.html">お寺の紹介</a></li>
+        <li><a href="teaching.html">法話・仏教の教え</a></li>
+        <li><a href="events.html">行事案内</a></li>
+        <li><a href="news.html">お知らせ・ブログ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>ご相談・ご連絡</h4>
+      <ul>
+        <li><a href="sougi.html">法事・葬儀のご相談</a></li>
+        <li><a href="ohaka.html">お墓・納骨のご案内</a></li>
+        <li><a href="index.html#contact">お問い合わせ</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 真照寺 All Rights Reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
